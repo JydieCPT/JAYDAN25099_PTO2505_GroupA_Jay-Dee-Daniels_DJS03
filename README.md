@@ -84,7 +84,7 @@ JAYDAN25099_PTO2505_GroupA_Jay-Dee-Daniels_DJS03/
 Follow these steps to run the project locally 👇
 
 # 1️⃣ Clone the repository
-git clone https://github.com/your-username/podcast-explorer.git
+git clone https://github.com/JydieCPT/JAYDAN25099_PTO2505_GroupA_Jay-Dee-Daniels_DJS03
 
 # 2️⃣ Navigate to the project folder
 cd podcast-explorer
