@@ -1,6 +1,17 @@
 // src/components/header.jsx
 // Simple header component for the PodcastApp
 
+/**
+ * Header component that displays the application title and sorting options.
+ *
+ * @component
+ * @example
+ * return (
+ *   <Header />
+ * )
+ *
+ * @returns {JSX.Element} The header section of the PodcastApp, including the app title and a sort dropdown.
+ */
 import React from "react";
 
 export default function Header() {
