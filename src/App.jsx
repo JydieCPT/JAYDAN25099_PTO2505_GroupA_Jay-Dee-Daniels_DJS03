@@ -3,6 +3,17 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 
+/**
+ * The root component of the Vite + React demo application.
+ * 
+ * Demonstrates a basic counter and hot module reloading (HMR) setup.
+ *
+ * @component
+ * @returns {JSX.Element} The main application layout displaying logos, a counter, and instructions.
+ *
+ * @example
+ * return <App />
+ */
 function App() {
   const [count, setCount] = useState(0)
 
